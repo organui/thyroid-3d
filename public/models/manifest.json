@@ -38,8 +38,8 @@
   },
   "runtime": {
     "file": "thyroid.glb",
-    "bytes": 1833032,
-    "sha256": "7247b9f636bbd72d7a2850e4fc3a438513e76df7d3859af873e2a79b32cd4b0a"
+    "bytes": 404424,
+    "sha256": "b2fc6acaee867cc99acbc7d6358d0af86c33a7d8168c0327adb1613f5aabbfb4"
   },
   "structures": [
     {
